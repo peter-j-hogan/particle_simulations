@@ -1,0 +1,36 @@
+{
+    "grid": {
+        "grid_width": 432,
+        "grid_height": 243,
+        "seed_point_type": "centre",
+        "seed_point_count": 0,
+        "seed_point_radius": 100,
+        "seed_point_inner_radius": 1,
+        "seed_point_outer_radius": 5,
+        "border": "all",
+        "edge_radius": 1,
+        "colourmap": "terrain",
+        "grid_null_value": 0,
+        "grid_null_colour": "black"
+    },
+    "simulation": {
+        "particle_add_condition": "full",
+        "max_particle_count": 150
+    },
+    "particles": {
+        "boundary": "kill",
+        "polarity": false,
+        "step_distribution": "identity",
+        "move_set": "8-cell"
+    },
+    "animation": {
+        "save": false,
+        "save_path_tag": "brownian",
+        "extension": "mp4",
+        "video_duration": 30,
+        "fps": 30,
+        "sim_duration": 60000,
+        "bitrate": 30000,
+        "dpi": 200
+    }
+}

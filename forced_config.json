@@ -1,0 +1,35 @@
+{
+    "simulation": {
+        "grid_width": 250,
+        "grid_height": 250,
+        "seed_point_type": "centre",
+        "seed_point_count": 1,
+        "colourmap": "copper",
+        "grid_null_value": "NaN",
+        "grid_null_colour": "honeydew",
+        "particle_add_condition": "incremental",
+        "max_particle_count": 750
+    },
+    "particles": {
+        "seed_point_type": "border",
+        "seed_point_border": "all",
+        "seed_point_distribution": "normal",
+        "boundary": "kill",
+        "crystalise": true,
+        "crystal_habit": "8-cell",
+        "polarity": false,
+        "step_distribution": "identity",
+        "move_set": "falling",
+        "forced": true
+    },
+    "animation": {
+        "save": true,
+        "save_path_tag": "forced_dla",
+        "extension": "mp4",
+        "video_duration": 30,
+        "fps": 30,
+        "sim_duration": 40000,
+        "bitrate": 30000,
+        "dpi": 100
+    }
+}
